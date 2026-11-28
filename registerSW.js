@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/active-mind/sw.js', { scope: '/active-mind/' })})}
